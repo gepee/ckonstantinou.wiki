@@ -21,4 +21,10 @@ To get started with the project, follow these steps:
 
 _If not automatically open the web browser then_
 Access the Application: Access the application by navigating to http://localhost:5000 in your web browser
+* Add assets, solar with {"capacity_in_MW":0.7}
+* open the gui 
+*add sensors 
+* add data 
+
+
 
