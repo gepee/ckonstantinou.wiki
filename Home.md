@@ -22,9 +22,10 @@ To get started with the project, follow these steps:
 _If not automatically open the web browser then_
 Access the Application: Access the application by navigating to http://localhost:5000 in your web browser
 * Add assets, solar with {"capacity_in_MW":0.7}
-* open the gui 
-*add sensors 
-* add data 
+* open the gui: Go to the repository local directory and then right click and open in terminal, in terminal type `python GUI_mian.py`
+* Make sure all the dependencies are installed, one can check requirment.txt file, if any module is missing , it can be simply installed by using pip install _module name_
+* There will be Four options in GUI, Add sensor , Add data, Start/ Stop recieving data, 
+* Add sensors first, than add data.
 
 
 
